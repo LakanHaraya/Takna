@@ -1,0 +1,29 @@
+###########################################
+# Takna Library keywords.txt
+# LNDH Pauswagan
+###########################################
+
+###########################################
+# Data Types / Structs
+###########################################
+TaknaTime          KEYWORD1
+
+###########################################
+# Core Functions
+###########################################
+takna_init         KEYWORD2
+takna_update       KEYWORD2
+takna_now          KEYWORD2
+takna_now_ms       KEYWORD2
+takna_is_valid     KEYWORD2
+takna_quality      KEYWORD2
+takna_monotonic_ms KEYWORD2
+takna_to_iso8601   KEYWORD2
+
+###########################################
+# Literals / Enums / Reserbado (para sa hinaharap)
+###########################################
+TAKNA_QUALITY_0    LITERAL1
+TAKNA_QUALITY_1    LITERAL1
+TAKNA_QUALITY_2    LITERAL1
+TAKNA_QUALITY_3    LITERAL1
